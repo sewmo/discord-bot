@@ -3,7 +3,9 @@
 A first Discord bot, in Python with discord.py.
 
 **Created:** December 2026  
-**Last changed:** December 2026
+**Last changed:** 6 December 2026
+
+> **Status:** Unfinished. It answers messages, but its commands don't work yet.
 
 ## About
 
@@ -55,5 +57,3 @@ The bot writes a detailed log to `discord.log`. It contains server and user name
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-Code by [sewmo](https://github.com/sewmo). Claude wrote this README and set up the repository.
